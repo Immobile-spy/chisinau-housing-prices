@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Chisinau Housing Asking Prices by Sector (immobile spy)"
+type: dataset
+authors:
+  - name: "immobile spy"
+    website: "https://immobile-spy.online"
+license: CC-BY-4.0
+url: "https://immobile-spy.online/ceny-na-kvartiry"
+keywords:
+  - Chisinau
+  - Moldova
+  - housing prices
+  - asking prices
+  - real estate
+  - apartments
+  - rent
+  - open data
+abstract: "Aggregated median asking prices and listing counts for apartments and houses for sale and rent in Chisinau, by sector and snapshot date, from real-estate agency listings."

@@ -1,0 +1,23 @@
+{
+  "title": "Chisinau Housing Asking Prices by Sector (immobile spy)",
+  "upload_type": "dataset",
+  "description": "Aggregated asking-price statistics for housing in Chisinau, Moldova: median asking price, 25th and 75th percentiles, median price per m2 (sale), median monthly rent and listing count for apartments and houses, by sector, market segment (new build / resale for apartments) and snapshot date. Asking prices from real-estate agency listings, not transaction prices. Source: aggregated from public listings of Chisinau real-estate agencies, as published on https://immobile-spy.online. Same filters as the source's price pages: no homes under construction, no closed listings, one row per property, groups with fewer than 5 listings suppressed. Aggregates only. Source tables: https://immobile-spy.online/ceny-na-kvartiry and https://immobile-spy.online/ro/preturi-apartamente",
+  "creators": [
+    {
+      "name": "immobile spy"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Chisinau",
+    "Moldova",
+    "housing prices",
+    "asking prices",
+    "real estate",
+    "apartments",
+    "rent",
+    "open data"
+  ],
+  "language": "eng",
+  "access_right": "open"
+}

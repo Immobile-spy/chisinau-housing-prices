@@ -1,0 +1,244 @@
+snapshot_date,deal_type,property_type,market_segment,area_level,sector,sector_name_en,sector_name_ru,sector_name_ro,listing_count,suppressed,median_price_eur,p25_price_eur,p75_price_eur,median_price_per_m2_eur,median_monthly_rent_eur
+2026-11-26,sale,apartment,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),713,false,125900,92900,169000,2045.45,
+2026-11-26,sale,apartment,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),850,false,120000,87900,159900,2011.68,
+2026-11-26,sale,apartment,all,sector,centru,Centru,Центр,Centru,96,false,169900,125000,214250,2297.61,
+2026-11-26,sale,apartment,all,sector,buiucani,Buiucani,Буюканы,Buiucani,91,false,140000,116000,185000,2191.94,
+2026-11-26,sale,apartment,all,sector,riscani,Râșcani,Рышкановка,Râșcani,99,false,115000,78950,181760,2216.67,
+2026-11-26,sale,apartment,all,sector,telecentru,Telecentru,Телецентр,Telecentru,47,false,128900,100500,172250,2106.38,
+2026-11-26,sale,apartment,all,sector,botanica,Botanica,Ботаника,Botanica,181,false,109900,75900,135500,1893.92,
+2026-11-26,sale,apartment,all,sector,ciocana,Ciocana,Чеканы,Ciocana,153,false,129900,99900,157900,1909.72,
+2026-11-26,sale,apartment,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,43,false,115900,89950,137000,1812.86,
+2026-11-26,sale,apartment,all,sector,sculeni,Sculeni,Скулянка,Sculeni,3,true,,,,,
+2026-11-26,sale,apartment,all,sector,suburbs,Suburbs,Пригород,Suburbii,137,false,96500,79500,115000,1815.79,
+2026-11-26,sale,apartment,new_build,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),430,false,154900,124900,191500,2271.58,
+2026-11-26,sale,apartment,new_build,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),549,false,139900,109000,182000,2160.92,
+2026-11-26,sale,apartment,new_build,sector,centru,Centru,Центр,Centru,61,false,195000,169900,250000,2650.60,
+2026-11-26,sale,apartment,new_build,sector,buiucani,Buiucani,Буюканы,Buiucani,64,false,171000,138625,201224.25,2297.97,
+2026-11-26,sale,apartment,new_build,sector,riscani,Râșcani,Рышкановка,Râșcani,52,false,176450,124625,260250,2546.89,
+2026-11-26,sale,apartment,new_build,sector,telecentru,Telecentru,Телецентр,Telecentru,30,false,157400,128250,184750,2287.19,
+2026-11-26,sale,apartment,new_build,sector,botanica,Botanica,Ботаника,Botanica,93,false,130000,105000,166500,1998.95,
+2026-11-26,sale,apartment,new_build,sector,ciocana,Ciocana,Чеканы,Ciocana,99,false,144900,124400,173000,2167.61,
+2026-11-26,sale,apartment,new_build,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,28,false,123900,113600,151400,1896.63,
+2026-11-26,sale,apartment,new_build,sector,sculeni,Sculeni,Скулянка,Sculeni,3,true,,,,,
+2026-11-26,sale,apartment,new_build,sector,suburbs,Suburbs,Пригород,Suburbii,119,false,98900,84250,121900,1923.08,
+2026-11-26,sale,apartment,resale,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),282,false,92450,67000,117800,1797.06,
+2026-11-26,sale,apartment,resale,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),300,false,90450,66100,115225,1775.56,
+2026-11-26,sale,apartment,resale,sector,centru,Centru,Центр,Centru,35,false,114900,78250,130000,1907.41,
+2026-11-26,sale,apartment,resale,sector,buiucani,Buiucani,Буюканы,Buiucani,27,false,100000,62500,128250,1902.99,
+2026-11-26,sale,apartment,resale,sector,riscani,Râșcani,Рышкановка,Râșcani,46,false,82900,60150,104900,1860.79,
+2026-11-26,sale,apartment,resale,sector,telecentru,Telecentru,Телецентр,Telecentru,17,false,96500,66900,114900,1678.67,
+2026-11-26,sale,apartment,resale,sector,botanica,Botanica,Ботаника,Botanica,88,false,79995,65375,110750,1832.50,
+2026-11-26,sale,apartment,resale,sector,ciocana,Ciocana,Чеканы,Ciocana,54,false,99900,65424.75,119900,1656.15,
+2026-11-26,sale,apartment,resale,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,15,false,89900,74900,109400,1800,
+2026-11-26,sale,apartment,resale,sector,suburbs,Suburbs,Пригород,Suburbii,18,false,70950,50675,95750,1311.26,
+2026-11-26,rent,apartment,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),82,false,580,450,850,,580
+2026-11-26,rent,apartment,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),86,false,560,450,850,,560
+2026-11-26,rent,apartment,all,sector,centru,Centru,Центр,Centru,30,false,800,557.50,1400,,800
+2026-11-26,rent,apartment,all,sector,buiucani,Buiucani,Буюканы,Buiucani,12,false,565,450,750,,565
+2026-11-26,rent,apartment,all,sector,riscani,Râșcani,Рышкановка,Râșcani,14,false,650,462.50,850,,650
+2026-11-26,rent,apartment,all,sector,telecentru,Telecentru,Телецентр,Telecentru,4,true,,,,,
+2026-11-26,rent,apartment,all,sector,botanica,Botanica,Ботаника,Botanica,14,false,525,412.50,587.50,,525
+2026-11-26,rent,apartment,all,sector,ciocana,Ciocana,Чеканы,Ciocana,7,false,470,400,510,,470
+2026-11-26,rent,apartment,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,1,true,,,,,
+2026-11-26,rent,apartment,all,sector,suburbs,Suburbs,Пригород,Suburbii,4,true,,,,,
+2026-11-26,rent,apartment,new_build,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),52,false,670,550,950,,670
+2026-11-26,rent,apartment,new_build,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),56,false,650,550,950,,650
+2026-11-26,rent,apartment,new_build,sector,centru,Centru,Центр,Centru,21,false,950,650,1450,,950
+2026-11-26,rent,apartment,new_build,sector,buiucani,Buiucani,Буюканы,Buiucani,8,false,635,537.50,750,,635
+2026-11-26,rent,apartment,new_build,sector,riscani,Râșcani,Рышкановка,Râșcani,10,false,800,650,925,,800
+2026-11-26,rent,apartment,new_build,sector,telecentru,Telecentru,Телецентр,Telecentru,3,true,,,,,
+2026-11-26,rent,apartment,new_build,sector,botanica,Botanica,Ботаника,Botanica,6,false,615,562.50,682.50,,615
+2026-11-26,rent,apartment,new_build,sector,ciocana,Ciocana,Чеканы,Ciocana,4,true,,,,,
+2026-11-26,rent,apartment,new_build,sector,suburbs,Suburbs,Пригород,Suburbii,4,true,,,,,
+2026-11-26,rent,apartment,resale,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),30,false,425,350,500,,425
+2026-11-26,rent,apartment,resale,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),30,false,425,350,500,,425
+2026-11-26,rent,apartment,resale,sector,centru,Centru,Центр,Centru,9,false,530,470,580,,530
+2026-11-26,rent,apartment,resale,sector,buiucani,Buiucani,Буюканы,Buiucani,4,true,,,,,
+2026-11-26,rent,apartment,resale,sector,riscani,Râșcani,Рышкановка,Râșcani,4,true,,,,,
+2026-11-26,rent,apartment,resale,sector,telecentru,Telecentru,Телецентр,Telecentru,1,true,,,,,
+2026-11-26,rent,apartment,resale,sector,botanica,Botanica,Ботаника,Botanica,8,false,425,396.25,485,,425
+2026-11-26,rent,apartment,resale,sector,ciocana,Ciocana,Чеканы,Ciocana,3,true,,,,,
+2026-11-26,rent,apartment,resale,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,1,true,,,,,
+2026-11-26,sale,house,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),74,false,339950,236225,476250,1617.19,
+2026-11-26,sale,house,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),203,false,249000,179950,347500,1433.82,
+2026-11-26,sale,house,all,sector,centru,Centru,Центр,Centru,11,false,340000,188000,550700,1363.64,
+2026-11-26,sale,house,all,sector,buiucani,Buiucani,Буюканы,Buiucani,13,false,350000,260000,550000,1800,
+2026-11-26,sale,house,all,sector,riscani,Râșcani,Рышкановка,Râșcani,13,false,385000,339900,429900,1604.17,
+2026-11-26,sale,house,all,sector,telecentru,Telecentru,Телецентр,Telecentru,8,false,278000,226500,578000,1824.66,
+2026-11-26,sale,house,all,sector,botanica,Botanica,Ботаника,Botanica,19,false,315000,254950,435000,1500,
+2026-11-26,sale,house,all,sector,ciocana,Ciocana,Чеканы,Ciocana,5,false,322900,299000,540000,2018.12,
+2026-11-26,sale,house,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,5,false,169900,130000,215000,1300,
+2026-11-26,sale,house,all,sector,suburbs,Suburbs,Пригород,Suburbii,129,false,229000,169900,274900,1305.56,
+2026-11-26,rent,house,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),14,false,1500,800,1925,,1500
+2026-11-26,rent,house,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),19,false,1500,1150,1850,,1500
+2026-11-26,rent,house,all,sector,centru,Centru,Центр,Centru,3,true,,,,,
+2026-11-26,rent,house,all,sector,buiucani,Buiucani,Буюканы,Buiucani,3,true,,,,,
+2026-11-26,rent,house,all,sector,riscani,Râșcani,Рышкановка,Râșcani,1,true,,,,,
+2026-11-26,rent,house,all,sector,telecentru,Telecentru,Телецентр,Telecentru,4,true,,,,,
+2026-11-26,rent,house,all,sector,botanica,Botanica,Ботаника,Botanica,1,true,,,,,
+2026-11-26,rent,house,all,sector,ciocana,Ciocana,Чеканы,Ciocana,1,true,,,,,
+2026-11-26,rent,house,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,1,true,,,,,
+2026-11-26,rent,house,all,sector,suburbs,Suburbs,Пригород,Suburbii,5,false,1350,1350,1500,,1350
+2026-12-01,sale,apartment,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),1182,false,126000,90225,174875,2083.33,
+2026-12-01,sale,apartment,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),1371,false,121800,88500,166500,2037.02,
+2026-12-01,sale,apartment,all,sector,centru,Centru,Центр,Centru,186,false,175000,119000,253750,2409.47,
+2026-12-01,sale,apartment,all,sector,buiucani,Buiucani,Буюканы,Buiucani,177,false,139900,105000,185000,2166.67,
+2026-12-01,sale,apartment,all,sector,riscani,Râșcani,Рышкановка,Râșcani,152,false,116250,83900,185750,2148.35,
+2026-12-01,sale,apartment,all,sector,telecentru,Telecentru,Телецентр,Telecentru,82,false,124250,95125,154800,2059.49,
+2026-12-01,sale,apartment,all,sector,botanica,Botanica,Ботаника,Botanica,296,false,114450,78500,145000,1948.44,
+2026-12-01,sale,apartment,all,sector,ciocana,Ciocana,Чеканы,Ciocana,220,false,128450,99900,157925,1955.04,
+2026-12-01,sale,apartment,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,65,false,114900,87900,135000,1800,
+2026-12-01,sale,apartment,all,sector,sculeni,Sculeni,Скулянка,Sculeni,4,true,,,,,
+2026-12-01,sale,apartment,all,sector,suburbs,Suburbs,Пригород,Suburbii,189,false,99000,82800,123000,1860,
+2026-12-01,sale,apartment,new_build,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),707,false,159900,124900,199999.50,2308.22,
+2026-12-01,sale,apartment,new_build,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),865,false,147900,114900,189990,2238,
+2026-12-01,sale,apartment,new_build,sector,centru,Centru,Центр,Centru,126,false,202450,168475,349975,2741.96,
+2026-12-01,sale,apartment,new_build,sector,buiucani,Buiucani,Буюканы,Buiucani,119,false,170000,132200,202449.50,2387.76,
+2026-12-01,sale,apartment,new_build,sector,riscani,Râșcani,Рышкановка,Râșcani,81,false,178900,124900,249000,2539.34,
+2026-12-01,sale,apartment,new_build,sector,telecentru,Telecentru,Телецентр,Telecentru,51,false,144900,114750,177000,2244.68,
+2026-12-01,sale,apartment,new_build,sector,botanica,Botanica,Ботаника,Botanica,150,false,139950,115925,175000,2110.32,
+2026-12-01,sale,apartment,new_build,sector,ciocana,Ciocana,Чеканы,Ciocana,139,false,146900,119900,173000,2166.67,
+2026-12-01,sale,apartment,new_build,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,37,false,128500,113600,159900,1982.54,
+2026-12-01,sale,apartment,new_build,sector,sculeni,Sculeni,Скулянка,Sculeni,4,true,,,,,
+2026-12-01,sale,apartment,new_build,sector,suburbs,Suburbs,Пригород,Suburbii,158,false,102250,85000,126500,1954.55,
+2026-12-01,sale,apartment,resale,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),473,false,89900,67500,115000,1782.43,
+2026-12-01,sale,apartment,resale,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),503,false,89800,66999.50,114900,1766.67,
+2026-12-01,sale,apartment,resale,sector,centru,Centru,Центр,Centru,60,false,111450,79125,128250,1872.28,
+2026-12-01,sale,apartment,resale,sector,buiucani,Buiucani,Буюканы,Buiucani,58,false,85450,59900,113717.50,1790.58,
+2026-12-01,sale,apartment,resale,sector,riscani,Râșcani,Рышкановка,Râșcani,70,false,84750,72225,103650,1845.24,
+2026-12-01,sale,apartment,resale,sector,telecentru,Telecentru,Телецентр,Telecentru,31,false,94500,55250,104444,1687.50,
+2026-12-01,sale,apartment,resale,sector,botanica,Botanica,Ботаника,Botanica,145,false,85000,67900,109900,1788.24,
+2026-12-01,sale,apartment,resale,sector,ciocana,Ciocana,Чеканы,Ciocana,81,false,99999,66999,120000,1693.06,
+2026-12-01,sale,apartment,resale,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,28,false,87950,74900,94975,1650,
+2026-12-01,sale,apartment,resale,sector,suburbs,Suburbs,Пригород,Suburbii,30,false,73900,56000,98375,1446.83,
+2026-12-01,rent,apartment,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),325,false,800,550,1280,,800
+2026-12-01,rent,apartment,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),333,false,800,550,1250,,800
+2026-12-01,rent,apartment,all,sector,centru,Centru,Центр,Centru,145,false,1150,760,1600,,1150
+2026-12-01,rent,apartment,all,sector,buiucani,Buiucani,Буюканы,Buiucani,43,false,700,550,900,,700
+2026-12-01,rent,apartment,all,sector,riscani,Râșcani,Рышкановка,Râșcani,56,false,850,550,1125,,850
+2026-12-01,rent,apartment,all,sector,telecentru,Telecentru,Телецентр,Telecentru,15,false,550,507.50,675,,550
+2026-12-01,rent,apartment,all,sector,botanica,Botanica,Ботаника,Botanica,45,false,700,550,820,,700
+2026-12-01,rent,apartment,all,sector,ciocana,Ciocana,Чеканы,Ciocana,17,false,500,450,550,,500
+2026-12-01,rent,apartment,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,4,true,,,,,
+2026-12-01,rent,apartment,all,sector,suburbs,Suburbs,Пригород,Suburbii,8,false,560,467.50,612.50,,560
+2026-12-01,rent,apartment,new_build,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),262,false,900,650,1487.50,,900
+2026-12-01,rent,apartment,new_build,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),270,false,850,650,1400,,850
+2026-12-01,rent,apartment,new_build,sector,centru,Centru,Центр,Centru,125,false,1250,850,1750,,1250
+2026-12-01,rent,apartment,new_build,sector,buiucani,Buiucani,Буюканы,Buiucani,35,false,700,585,900,,700
+2026-12-01,rent,apartment,new_build,sector,riscani,Râșcani,Рышкановка,Râșcani,48,false,900,737.50,1300,,900
+2026-12-01,rent,apartment,new_build,sector,telecentru,Telecentru,Телецентр,Telecentru,12,false,625,545,712.50,,625
+2026-12-01,rent,apartment,new_build,sector,botanica,Botanica,Ботаника,Botanica,31,false,750,675,900,,750
+2026-12-01,rent,apartment,new_build,sector,ciocana,Ciocana,Чеканы,Ciocana,10,false,525,477.50,587.50,,525
+2026-12-01,rent,apartment,new_build,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,1,true,,,,,
+2026-12-01,rent,apartment,new_build,sector,suburbs,Suburbs,Пригород,Suburbii,8,false,560,467.50,612.50,,560
+2026-12-01,rent,apartment,resale,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),63,false,450,400,550,,450
+2026-12-01,rent,apartment,resale,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),63,false,450,400,550,,450
+2026-12-01,rent,apartment,resale,sector,centru,Centru,Центр,Centru,20,false,555,450,962.50,,555
+2026-12-01,rent,apartment,resale,sector,buiucani,Buiucani,Буюканы,Buiucani,8,false,450,392.50,550,,450
+2026-12-01,rent,apartment,resale,sector,riscani,Râșcani,Рышкановка,Râșcani,8,false,390,337.50,462.50,,390
+2026-12-01,rent,apartment,resale,sector,telecentru,Telecentru,Телецентр,Telecentru,3,true,,,,,
+2026-12-01,rent,apartment,resale,sector,botanica,Botanica,Ботаника,Botanica,14,false,450,385,480,,450
+2026-12-01,rent,apartment,resale,sector,ciocana,Ciocana,Чеканы,Ciocana,7,false,430,365,475,,430
+2026-12-01,rent,apartment,resale,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,3,true,,,,,
+2026-12-01,sale,house,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),136,false,342500,247400,500000,1699.50,
+2026-12-01,sale,house,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),435,false,249900,169900,365000,1458.33,
+2026-12-01,sale,house,all,sector,centru,Centru,Центр,Centru,26,false,414500,256400,676250,1677.68,
+2026-12-01,sale,house,all,sector,buiucani,Buiucani,Буюканы,Buiucani,26,false,352450,259925,443675,1869.78,
+2026-12-01,sale,house,all,sector,riscani,Râșcani,Рышкановка,Râșcani,27,false,415000,342450,557950,1772.49,
+2026-12-01,sale,house,all,sector,telecentru,Telecentru,Телецентр,Telecentru,21,false,260000,200000,444000,1468.75,
+2026-12-01,sale,house,all,sector,botanica,Botanica,Ботаника,Botanica,19,false,315000,254950,435000,1500,
+2026-12-01,sale,house,all,sector,ciocana,Ciocana,Чеканы,Ciocana,12,false,269500,236250,335925,1711.53,
+2026-12-01,sale,house,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,5,false,169900,130000,215000,1300,
+2026-12-01,sale,house,all,sector,suburbs,Suburbs,Пригород,Suburbii,299,false,225000,149995,310500,1377.95,
+2026-12-01,rent,house,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),42,false,2400,1387.50,3500,,2400
+2026-12-01,rent,house,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),57,false,2000,1350,3500,,2000
+2026-12-01,rent,house,all,sector,centru,Centru,Центр,Centru,14,false,2150,900,3500,,2150
+2026-12-01,rent,house,all,sector,buiucani,Buiucani,Буюканы,Buiucani,7,false,3000,1125,3000,,3000
+2026-12-01,rent,house,all,sector,riscani,Râșcani,Рышкановка,Râșcani,6,false,3350,2075,5000,,3350
+2026-12-01,rent,house,all,sector,telecentru,Telecentru,Телецентр,Telecentru,9,false,1700,1100,2800,,1700
+2026-12-01,rent,house,all,sector,botanica,Botanica,Ботаника,Botanica,2,true,,,,,
+2026-12-01,rent,house,all,sector,ciocana,Ciocana,Чеканы,Ciocana,3,true,,,,,
+2026-12-01,rent,house,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,1,true,,,,,
+2026-12-01,rent,house,all,sector,suburbs,Suburbs,Пригород,Suburbii,15,false,1500,1275,2600,,1500
+2026-12-08,sale,apartment,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),2160,false,130000,97850,183925,2122.51,
+2026-12-08,sale,apartment,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),2570,false,125949.50,92900,174900,2058.82,
+2026-12-08,sale,apartment,all,sector,centru,Centru,Центр,Centru,361,false,185000,125900,290000,2543.48,
+2026-12-08,sale,apartment,all,sector,buiucani,Buiucani,Буюканы,Buiucani,365,false,149900,114999,192400,2256.45,
+2026-12-08,sale,apartment,all,sector,riscani,Râșcani,Рышкановка,Râșcani,265,false,124900,86900,199900,2152.78,
+2026-12-08,sale,apartment,all,sector,telecentru,Telecentru,Телецентр,Telecentru,173,false,118130,85000,164900,2000,
+2026-12-08,sale,apartment,all,sector,botanica,Botanica,Ботаника,Botanica,538,false,118250,85000,149900,1937.41,
+2026-12-08,sale,apartment,all,sector,ciocana,Ciocana,Чеканы,Ciocana,355,false,133000,107745,165000,2083.33,
+2026-12-08,sale,apartment,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,97,false,115000,90000,139000,1820.75,
+2026-12-08,sale,apartment,all,sector,sculeni,Sculeni,Скулянка,Sculeni,6,false,183950,153675,191500,2272.56,
+2026-12-08,sale,apartment,all,sector,suburbs,Suburbs,Пригород,Suburbii,410,false,99000,79900,127675,1723.64,
+2026-12-08,sale,apartment,new_build,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),1281,false,159900,124900,209000,2319.44,
+2026-12-08,sale,apartment,new_build,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),1609,false,145900,112500,192000,2220.37,
+2026-12-08,sale,apartment,new_build,sector,centru,Centru,Центр,Centru,238,false,210500,160725,338750,2736.64,
+2026-12-08,sale,apartment,new_build,sector,buiucani,Buiucani,Буюканы,Buiucani,230,false,175000,135225,209000,2439.69,
+2026-12-08,sale,apartment,new_build,sector,riscani,Râșcani,Рышкановка,Râșcani,156,false,163612,117875,236275,2276.36,
+2026-12-08,sale,apartment,new_build,sector,telecentru,Telecentru,Телецентр,Telecentru,113,false,139000,104900,175322,2142.86,
+2026-12-08,sale,apartment,new_build,sector,botanica,Botanica,Ботаника,Botanica,263,false,137900,115950,173900,2109.38,
+2026-12-08,sale,apartment,new_build,sector,ciocana,Ciocana,Чеканы,Ciocana,223,false,154000,124400,184950,2277.78,
+2026-12-08,sale,apartment,new_build,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,52,false,128500,113712.50,159900,1960.27,
+2026-12-08,sale,apartment,new_build,sector,sculeni,Sculeni,Скулянка,Sculeni,6,false,183950,153675,191500,2272.56,
+2026-12-08,sale,apartment,new_build,sector,suburbs,Suburbs,Пригород,Suburbii,328,false,100000,81975,133500,1833.33,
+2026-12-08,sale,apartment,resale,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),602,false,93350,72900,116900,1786.97,
+2026-12-08,sale,apartment,resale,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),638,false,91850,69900,115000,1766.31,
+2026-12-08,sale,apartment,resale,sector,centru,Centru,Центр,Centru,75,false,115000,82500,129450,1889.13,
+2026-12-08,sale,apartment,resale,sector,buiucani,Buiucani,Буюканы,Buiucani,73,false,89900,67900,119900,1785.71,
+2026-12-08,sale,apartment,resale,sector,riscani,Râșcani,Рышкановка,Râșcani,90,false,85950,73925,101475,1828.05,
+2026-12-08,sale,apartment,resale,sector,telecentru,Telecentru,Телецентр,Telecentru,39,false,87900,55250,102944,1647.06,
+2026-12-08,sale,apartment,resale,sector,botanica,Botanica,Ботаника,Botanica,198,false,89450,69600,114975,1832.50,
+2026-12-08,sale,apartment,resale,sector,ciocana,Ciocana,Чеканы,Ciocana,95,false,99999,75450,119900,1693.06,
+2026-12-08,sale,apartment,resale,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,32,false,89900,83725,111150,1661.65,
+2026-12-08,sale,apartment,resale,sector,suburbs,Suburbs,Пригород,Suburbii,36,false,75700,54500,97550,1471.69,
+2026-12-08,rent,apartment,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),664,false,1000,650,1500,,1000
+2026-12-08,rent,apartment,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),674,false,950,650,1500,,950
+2026-12-08,rent,apartment,all,sector,centru,Centru,Центр,Centru,351,false,1250,850,1900,,1250
+2026-12-08,rent,apartment,all,sector,buiucani,Buiucani,Буюканы,Buiucani,70,false,700,550,900,,700
+2026-12-08,rent,apartment,all,sector,riscani,Râșcani,Рышкановка,Râșcani,95,false,990,725,1400,,990
+2026-12-08,rent,apartment,all,sector,telecentru,Telecentru,Телецентр,Telecentru,23,false,600,515,875,,600
+2026-12-08,rent,apartment,all,sector,botanica,Botanica,Ботаника,Botanica,77,false,700,550,1000,,700
+2026-12-08,rent,apartment,all,sector,ciocana,Ciocana,Чеканы,Ciocana,41,false,600,500,900,,600
+2026-12-08,rent,apartment,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,7,false,500,425,550,,500
+2026-12-08,rent,apartment,all,sector,suburbs,Suburbs,Пригород,Suburbii,10,false,585,512.50,642.50,,585
+2026-12-08,rent,apartment,new_build,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),543,false,1100,750,1600,,1100
+2026-12-08,rent,apartment,new_build,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),552,false,1050,722.50,1600,,1050
+2026-12-08,rent,apartment,new_build,sector,centru,Centru,Центр,Centru,304,false,1300,897.50,2000,,1300
+2026-12-08,rent,apartment,new_build,sector,buiucani,Buiucani,Буюканы,Buiucani,53,false,750,600,900,,750
+2026-12-08,rent,apartment,new_build,sector,riscani,Râșcani,Рышкановка,Râșcani,79,false,1000,800,1500,,1000
+2026-12-08,rent,apartment,new_build,sector,telecentru,Telecentru,Телецентр,Telecentru,19,false,750,550,975,,750
+2026-12-08,rent,apartment,new_build,sector,botanica,Botanica,Ботаника,Botanica,54,false,750,650,1075,,750
+2026-12-08,rent,apartment,new_build,sector,ciocana,Ciocana,Чеканы,Ciocana,31,false,600,550,950,,600
+2026-12-08,rent,apartment,new_build,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,3,true,,,,,
+2026-12-08,rent,apartment,new_build,sector,suburbs,Suburbs,Пригород,Suburbii,9,false,600,550,650,,600
+2026-12-08,rent,apartment,resale,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),96,false,500,400,812.50,,500
+2026-12-08,rent,apartment,resale,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),97,false,500,400,800,,500
+2026-12-08,rent,apartment,resale,sector,centru,Centru,Центр,Centru,36,false,850,542.50,1025,,850
+2026-12-08,rent,apartment,resale,sector,buiucani,Buiucani,Буюканы,Buiucani,13,false,450,400,600,,450
+2026-12-08,rent,apartment,resale,sector,riscani,Râșcani,Рышкановка,Râșcani,13,false,400,330,500,,400
+2026-12-08,rent,apartment,resale,sector,telecentru,Telecentru,Телецентр,Telecentru,3,true,,,,,
+2026-12-08,rent,apartment,resale,sector,botanica,Botanica,Ботаника,Botanica,19,false,450,400,550,,450
+2026-12-08,rent,apartment,resale,sector,ciocana,Ciocana,Чеканы,Ciocana,8,false,450,406.25,512.50,,450
+2026-12-08,rent,apartment,resale,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,4,true,,,,,
+2026-12-08,rent,apartment,resale,sector,suburbs,Suburbs,Пригород,Suburbii,1,true,,,,,
+2026-12-08,sale,house,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),296,false,375000,264500,630000,1801.16,
+2026-12-08,sale,house,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),925,false,263000,189900,380000,1500,
+2026-12-08,sale,house,all,sector,centru,Centru,Центр,Centru,64,false,505000,283750,750000,1807.69,
+2026-12-08,sale,house,all,sector,buiucani,Buiucani,Буюканы,Buiucani,58,false,360000,289000,489975,1852.13,
+2026-12-08,sale,house,all,sector,riscani,Râșcani,Рышкановка,Râșcani,45,false,420000,339900,570000,1818.18,
+2026-12-08,sale,house,all,sector,telecentru,Telecentru,Телецентр,Telecentru,59,false,409000,250950,874500,1875,
+2026-12-08,sale,house,all,sector,botanica,Botanica,Ботаника,Botanica,41,false,320000,269900,455000,1514.29,
+2026-12-08,sale,house,all,sector,ciocana,Ciocana,Чеканы,Ciocana,24,false,289500,253750,412500,1711.53,
+2026-12-08,sale,house,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,5,false,174300,169900,215000,1628.97,
+2026-12-08,sale,house,all,sector,suburbs,Suburbs,Пригород,Suburbii,629,false,234900,170000,320000,1385.71,
+2026-12-08,rent,house,all,city,city,Chișinău city (without suburbs),Кишинёв (без пригорода),Chișinău oraș (fără suburbii),96,false,2999.50,1875,4000,,2999.50
+2026-12-08,rent,house,all,all,all,All areas (city and suburbs),Все зоны (город и пригород),Toate zonele (oraș și suburbii),135,false,2500,1500,4000,,2500
+2026-12-08,rent,house,all,sector,centru,Centru,Центр,Centru,38,false,3500,2000,4000,,3500
+2026-12-08,rent,house,all,sector,buiucani,Buiucani,Буюканы,Buiucani,10,false,2350,1425,3000,,2350
+2026-12-08,rent,house,all,sector,riscani,Râșcani,Рышкановка,Râșcani,8,false,4500,2975,6125,,4500
+2026-12-08,rent,house,all,sector,telecentru,Telecentru,Телецентр,Telecentru,21,false,2800,1700,4500,,2800
+2026-12-08,rent,house,all,sector,botanica,Botanica,Ботаника,Botanica,12,false,3250,2000,4475,,3250
+2026-12-08,rent,house,all,sector,ciocana,Ciocana,Чеканы,Ciocana,5,false,2300,2200,2600,,2300
+2026-12-08,rent,house,all,sector,posta_veche,Poșta Veche,Старая Почта,Poșta Veche,2,true,,,,,
+2026-12-08,rent,house,all,sector,suburbs,Suburbs,Пригород,Suburbii,39,false,1700,1350,3000,,1700
