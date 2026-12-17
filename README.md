@@ -1,5 +1,9 @@
 # Chisinau Housing Asking Prices by Sector (immobile spy)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25328851.svg)](https://doi.org/10.5281/zenodo.25328851)
+
+Cite this dataset: immobile spy (2026). *Chisinau Housing Asking Prices by Sector* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25328851
+
 ## What this is
 
 Aggregated asking-price statistics for housing in Chișinău, Moldova: apartments and houses, for sale and for rent, by sector and by snapshot date. The figures are medians, percentiles and listing counts. The dataset contains no individual listings, listing URLs, addresses or listing texts.
